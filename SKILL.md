@@ -1,6 +1,6 @@
 ---
 name: vercel-react-best-practices
-description: React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle optimization, or performance improvements.
+description: React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when the task explicitly involves performance optimization, profiling, or fixing performance issues in React/Next.js code. Triggers on tasks mentioning performance, speed, latency, bundle size, re-renders, waterfalls, lazy loading, or optimization. Do NOT trigger for general React feature development, UI implementation, or bug fixes unrelated to performance.
 license: MIT
 metadata:
   author: vercel
@@ -14,11 +14,19 @@ Comprehensive performance optimization guide for React and Next.js applications,
 ## When to Apply
 
 Reference these guidelines when:
-- Writing new React components or Next.js pages
-- Implementing data fetching (client or server-side)
-- Reviewing code for performance issues
-- Refactoring existing React/Next.js code
-- Optimizing bundle size or load times
+- Optimizing React/Next.js application performance
+- Profiling or fixing slow renders, large bundles, or waterfall requests
+- Reviewing code specifically for performance issues
+- Refactoring existing code to improve speed or reduce bundle size
+- Implementing data fetching patterns that must be optimized for latency
+
+## When NOT to Apply
+
+Do not activate this skill for:
+- General React feature development (forms, UI components, routing)
+- Bug fixes unrelated to performance
+- Styling, layout, or accessibility tasks
+- Adding new pages or components without performance requirements
 
 ## Rule Categories by Priority
 
