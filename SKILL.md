@@ -27,7 +27,7 @@ Reference these guidelines when:
 | 1 | Eliminating Waterfalls | CRITICAL | `async-` |
 | 2 | Bundle Size Optimization | CRITICAL | `bundle-` |
 | 3 | Server-Side Performance | HIGH | `server-` |
-| 4 | Client-Side Data Fetching | MEDIUM-HIGH | `client-` |
+| 4 | Client-Side Patterns | MEDIUM-HIGH | `client-` |
 | 5 | Re-render Optimization | MEDIUM | `rerender-` |
 | 6 | Rendering Performance | MEDIUM | `rendering-` |
 | 7 | JavaScript Performance | LOW-MEDIUM | `js-` |
@@ -59,8 +59,11 @@ Reference these guidelines when:
 - `server-parallel-fetching` - Restructure components to parallelize fetches
 - `server-after-nonblocking` - Use after() for non-blocking operations
 
-### 4. Client-Side Data Fetching (MEDIUM-HIGH)
+### 4. Client-Side Patterns (MEDIUM-HIGH)
 
+- `client-cache-fetched-data` - Use SWR/React Query for caching and deduplication
+- `client-prefetch-data` - Prefetch data on hover/focus for instant navigation
+- `client-optimistic-updates` - Update UI immediately, reconcile with server
 - `client-event-listeners` - Deduplicate global event listeners
 - `client-passive-event-listeners` - Use passive listeners for scroll
 

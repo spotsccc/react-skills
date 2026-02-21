@@ -20,10 +20,10 @@ The section ID (in parentheses) is the filename prefix used to group rules.
 **Impact:** HIGH  
 **Description:** Optimizing server-side rendering and data fetching eliminates server-side waterfalls and reduces response times.
 
-## 4. Client-Side Data Fetching (client)
+## 4. Client-Side Patterns (client)
 
-**Impact:** MEDIUM-HIGH  
-**Description:** Automatic deduplication and efficient data fetching patterns reduce redundant network requests.
+**Impact:** MEDIUM-HIGH
+**Description:** Efficient client-side data fetching, caching, and event handling patterns reduce redundant network requests and improve responsiveness.
 
 ## 5. Re-render Optimization (rerender)
 
